@@ -1,0 +1,11 @@
+
+wrote to /home/user/claude/assets/img/ (assets/img/ in the site folder /home/user/claude; a page in that folder loads them as assets/img/<file>)
+
+page images at 1440 (the file each of the 11 photographs in this folder loads, the hero at 2x): about 1,770 KiB of 2,400 - WARN: perf.mjs warns above 1,200 KiB (it fails above 2,400)
+  heaviest: photo-f150992325.webp 363 KiB, photo-f134471746.webp 215 KiB, photo-f150992306.webp 208 KiB
+
+/home/user/claude/assets/img/credits.json
+once the page's markup uses these files (credits reads the page for them, so not before): node /home/user/claude/.agents/skills/design-taste-frontend/scripts/photos.mjs credits --out /home/user/claude prints the footer credits for the photographs it uses
+
+not saved:
+f4571001: gave up after 5 tries
