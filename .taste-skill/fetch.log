@@ -1,0 +1,39 @@
+saved photo-f150992325-500.webp (46 KB), photo-f150992325-960.webp (139 KB), photo-f150992325-1280.webp (217 KB), photo-f150992325.webp (363 KB)  landscape 1.51  Camaro at Classic Car Meet on 21st of July 2019 at Bauma
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f34577693-500.webp (43 KB), photo-f34577693-960.webp (127 KB), photo-f34577693.webp (205 KB)  landscape 1.33  Used car dealership in Santiago, Chile
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f145412633-500.webp (16 KB), photo-f145412633-960.webp (34 KB), photo-f145412633.webp (50 KB)  landscape 1.5  Close-up of an electric car charging. Traffic lights in a blurry background
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f200391378-500.webp (34 KB), photo-f200391378-960.webp (85 KB), photo-f200391378.webp (128 KB)  landscape 1.78  Renault Trafic E-Tech IAA Transportation 2026 (DSC2179)
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f120161546-500.webp (38 KB), photo-f120161546-960.webp (151 KB)  landscape 1.5  Car interior 4
+  left out (over the 250 KB image cap): 1280w 287 KB
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f158456722-500.webp (33 KB), photo-f158456722-960.webp (86 KB), photo-f158456722.webp (130 KB)  landscape 1.57  2009-05-26 Classic Car Club, London 15
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f109456131-500.webp (29 KB), photo-f109456131-960.webp (88 KB), photo-f109456131.webp (146 KB)  landscape 1.33  Dark Blue 2005 Ford Explorer at Car Dealership
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+
+wrote to /home/user/claude/assets/img/ (assets/img/ in the site folder /home/user/claude; a page in that folder loads them as assets/img/<file>)
+
+page images at 1440 (the file each of the 7 photographs in this folder loads, the hero at 2x): about 1,173 KiB of 2,400 - PASS
+
+the <img> for each (the hero is sized 100vw, as Recipe 3 shows it full width, with a 780x975 phone crop in a <picture>; keep data-phone-fill on the hero picture or img; any other picture is sized for a half-width or full-width frame: set sizes to the shown width; the hero eager, the rest lazy, none hidden or faded in; a photograph in a nav menu, a tab, a carousel or a sideways-scrolling row drops loading="lazy", which may never fire there; data-source and data-subject stay on every picture):
+<picture data-phone-fill><source media="(max-width: 639px)" srcset="assets/img/photo-f150992325-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f150992325.webp" srcset="assets/img/photo-f150992325-500.webp 500w, assets/img/photo-f150992325-960.webp 960w, assets/img/photo-f150992325-1280.webp 1280w, assets/img/photo-f150992325.webp 1920w" sizes="100vw" width="1920" height="1272" alt="Camaro at Classic Car Meet on 21st of July 2019 at Bauma" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="stand-in"></picture>  <!-- full-bleed (hero--place, hero--photo): <picture class="hero__bg">, a direct child of the section beside its .wrap; in a frame (.hero__media): as printed -->
+<img src="assets/img/photo-f34577693.webp" srcset="assets/img/photo-f34577693-500.webp 500w, assets/img/photo-f34577693-960.webp 960w, assets/img/photo-f34577693.webp 1280w" sizes="(max-width: 639px) 166vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Used car dealership in Santiago, Chile" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f145412633.webp" srcset="assets/img/photo-f145412633-500.webp 500w, assets/img/photo-f145412633-960.webp 960w, assets/img/photo-f145412633.webp 1280w" sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Close-up of an electric car charging. Traffic lights in a blurry background" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f200391378.webp" srcset="assets/img/photo-f200391378-500.webp 500w, assets/img/photo-f200391378-960.webp 960w, assets/img/photo-f200391378.webp 1280w" sizes="(max-width: 639px) 223vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="719" alt="Renault Trafic E-Tech IAA Transportation 2026 (DSC2179)" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f120161546-960.webp" srcset="assets/img/photo-f120161546-500.webp 500w, assets/img/photo-f120161546-960.webp 960w" sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw" width="960" height="640" alt="Car interior 4" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f158456722.webp" srcset="assets/img/photo-f158456722-500.webp 500w, assets/img/photo-f158456722-960.webp 960w, assets/img/photo-f158456722.webp 1280w" sizes="(max-width: 639px) 196vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="815" alt="2009-05-26 Classic Car Club, London 15" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f109456131.webp" srcset="assets/img/photo-f109456131-500.webp 500w, assets/img/photo-f109456131-960.webp 960w, assets/img/photo-f109456131.webp 1280w" sizes="(max-width: 639px) 166vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Dark Blue 2005 Ford Explorer at Car Dealership" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+
+/home/user/claude/assets/img/credits.json
+once the page's markup uses these files (credits reads the page for them, so not before): node /home/user/claude/.agents/skills/design-taste-frontend/scripts/photos.mjs credits --out /home/user/claude prints the footer credits for the photographs it uses
+
+not saved:
+f134471746: gave up after 5 tries
+f150992327: gave up after 5 tries
+f110411734: gave up after 5 tries
+f136180869: gave up after 5 tries
+f150992306: gave up after 5 tries
+f4571001: gave up after 5 tries

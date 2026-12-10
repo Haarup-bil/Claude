@@ -1,0 +1,26 @@
+saved photo-f134471746-500.webp (43 KB), photo-f134471746-960.webp (130 KB), photo-f134471746.webp (215 KB)  landscape 1.55  1967 Volvo 122S station wagon, front right (ISWC meet, July 15, 2023)
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f150992327-500.webp (29 KB), photo-f150992327-960.webp (81 KB), photo-f150992327.webp (121 KB)  landscape 1.51  Chevrolet Camaro at Classic Car Meet on 21st of July 2019 at Bauma 31
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f136180869-500.webp (10 KB), photo-f136180869-960.webp (33 KB), photo-f136180869.webp (53 KB)  landscape 1.89  320d BMW's car key (177809156)
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f150992306-500.webp (37 KB), photo-f150992306-960.webp (122 KB), photo-f150992306.webp (208 KB)  landscape 1.51  American Cars at Classic Car Meet on 21st of July 2019 at Bauma 14
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+
+wrote to /home/user/claude/assets/img/ (assets/img/ in the site folder /home/user/claude; a page in that folder loads them as assets/img/<file>)
+
+page images at 1440 (the file each of the 11 photographs in this folder loads, the hero at 2x): about 1,770 KiB of 2,400 - WARN: perf.mjs warns above 1,200 KiB (it fails above 2,400)
+  heaviest: photo-f150992325.webp 363 KiB, photo-f134471746.webp 215 KiB, photo-f150992306.webp 208 KiB
+
+the <img> for each (the hero is sized 100vw, as Recipe 3 shows it full width, with a 780x975 phone crop in a <picture>; keep data-phone-fill on the hero picture or img; any other picture is sized for a half-width or full-width frame: set sizes to the shown width; the hero eager, the rest lazy, none hidden or faded in; a photograph in a nav menu, a tab, a carousel or a sideways-scrolling row drops loading="lazy", which may never fire there; data-source and data-subject stay on every picture):
+<img src="assets/img/photo-f134471746.webp" srcset="assets/img/photo-f134471746-500.webp 500w, assets/img/photo-f134471746-960.webp 960w, assets/img/photo-f134471746.webp 1280w" sizes="(max-width: 639px) 194vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="826" alt="1967 Volvo 122S station wagon, front right (ISWC meet, July 15, 2023)" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f150992327.webp" srcset="assets/img/photo-f150992327-500.webp 500w, assets/img/photo-f150992327-960.webp 960w, assets/img/photo-f150992327.webp 1280w" sizes="(max-width: 639px) 189vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="848" alt="Chevrolet Camaro at Classic Car Meet on 21st of July 2019 at Bauma 31" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f136180869.webp" srcset="assets/img/photo-f136180869-500.webp 500w, assets/img/photo-f136180869-960.webp 960w, assets/img/photo-f136180869.webp 1280w" sizes="(max-width: 639px) 236vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="677" alt="320d BMW's car key (177809156)" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f150992306.webp" srcset="assets/img/photo-f150992306-500.webp 500w, assets/img/photo-f150992306-960.webp 960w, assets/img/photo-f150992306.webp 1280w" sizes="(max-width: 639px) 189vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="848" alt="American Cars at Classic Car Meet on 21st of July 2019 at Bauma 14" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+
+/home/user/claude/assets/img/credits.json
+once the page's markup uses these files (credits reads the page for them, so not before): node /home/user/claude/.agents/skills/design-taste-frontend/scripts/photos.mjs credits --out /home/user/claude prints the footer credits for the photographs it uses
+
+not saved:
+f110411734: gave up after 5 tries
+f4571001: gave up after 5 tries
