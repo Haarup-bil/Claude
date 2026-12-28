@@ -10,7 +10,7 @@ nyheder og gradvist gør sig selv bedre, uden at computer eller telefon er tænd
 - Den skal lære mønstre og forbedre sig selv over tid.
 - Nyheder skal med i designet.
 - Målet er mindst 20 % i årligt afkast.
-- Den stopper helt, hvis 10.000 kr. falder til 8.000 kr.
+- Hvis 10.000 kr. falder til 8.000 kr., holder den pause og sender dig en besked.
 - Nordiske aktier.
 - Fem agenter: én finder nyheder, én vurderer troværdighed, og tre vurderer,
   om der skal købes, ventes eller sælges.
@@ -87,10 +87,11 @@ offentliggjort dengang. Skjulte navne mindsker sprogmodellens forhåndsviden, me
 fjerner den ikke. Resultater med nyheder markeres derfor som usikre.
 
 ### Sikkerhedsregler uden for modellens rækkevidde
-- Stop helt ved 8.000 kr. ud af 10.000 kr.: sælg alt, og send besked. Kun du kan
-  starte den igen. Ved pludselige kursfald kan tabet blive større end grænsen.
-- Åbent spørgsmål: automatisk salg ved 8.000 kr. eller pause og spørg. Indtil du
-  vælger andet, gælder automatisk salg.
+- Pause ved 8.000 kr. ud af 10.000 kr.: ingen køb eller salg, før du svarer.
+  Aktierne beholdes, så værdien kan falde yderligere under pausen.
+- Beskeden viser værdi, tab, årsag, nuværende aktier og agenternes vurdering,
+  med valgene: fortsæt, sælg alt eller bliv på pause. Uden svar sendes en
+  påmindelse dagligt, og pausen fortsætter.
 - Stopknap og alarm, hvis den fejler eller ikke har kørt.
 - Højst 10 % af værdien i én aktie og højst 5 nye køb pr. dag.
 - Ingen handel, hvis data mangler eller er forældede.
@@ -121,7 +122,7 @@ belønning + nyheder, og de fem agenter. Hver agent slås også fra på skift, s
 man kan se, om den hjælper.
 
 ## Færdig, når
-- Tests viser, at fremtidige data ikke kan slippe ind, og at stopgrænsen virker.
+- Tests viser, at fremtidige data ikke kan slippe ind, og at pausen ved 8.000 kr. virker.
 - Et simuleret år kan gentages med samme resultat.
 - Den har kørt dagligt med falske penge i mindst tre måneder.
 
