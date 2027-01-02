@@ -1,0 +1,12 @@
+[
+ {
+  "check": "copy-headings",
+  "target": "h2#biler-h",
+  "reason": "Siden er på dansk; kontrollens navneordsliste er engelsk. Alle overskrifter nævner biler, auktion, salg, spørgsmål eller vurdering."
+ },
+ {
+  "check": "no-visual",
+  "target": "section#spoergsmaal",
+  "reason": "Opskriften (sections.md) tillader et FAQ-afsnit uden billede én gang; naboerne har begge billeder."
+ }
+]
